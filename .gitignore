@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+*.app/
+.DS_Store
+.claude/settings.local.json
+Resources/oui.tsv
